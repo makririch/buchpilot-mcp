@@ -1,0 +1,2 @@
+// === Gemeinsame Entity-Typen ===
+export {};
